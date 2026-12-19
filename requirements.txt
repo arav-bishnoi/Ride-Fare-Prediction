@@ -1,9 +1,17 @@
-numpy
-pandas
-matplotlib
-seaborn
-scipy
-scikit-learn
-statsmodels
-jupyter
-ipykernel
+# Python 3.12 recommended. Compatible ranges, not an exact environment lock.
+
+# Data analysis
+numpy>=1.26,<3
+pandas>=2.2,<4
+
+# Visualization
+matplotlib>=3.8,<4
+seaborn>=0.13.2,<0.14
+
+# Statistics and machine learning
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+
+# Notebook environment
+notebook>=7,<8
+ipykernel>=6,<8
